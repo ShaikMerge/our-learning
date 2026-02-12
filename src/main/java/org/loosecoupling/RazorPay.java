@@ -1,5 +1,8 @@
 package org.loosecoupling;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class RazorPay implements PaymentService {
 
 
@@ -7,5 +10,8 @@ public class RazorPay implements PaymentService {
         System.out.println("Payment done using RazorPay");
     }
 
-
+    @Override
+    public String toString() {
+        return "RazorPay{}";
+    }
 }
