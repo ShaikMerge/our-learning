@@ -77,7 +77,6 @@ public class Main {
 
         System.out.println(collect5);
 
-    Sjas
 
 
     }
